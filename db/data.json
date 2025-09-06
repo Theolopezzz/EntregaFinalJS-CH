@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "nombre": "Campo",
+        "precio": 5000,
+        "cantidad": 0,
+        "descripcion": "Sector de campo frente al escenario, sin asientos",
+        "imagen": "./imgs/Campo.png"
+    },
+    {
+        "id": 2,
+        "nombre": "Platea",
+        "precio": 7000,
+        "cantidad": 0,
+        "descripcion": "Asientos numerados a los laterales del escenario",
+        "imagen": "./imgs/Platea.png"
+    },
+    {
+        "id": 3,
+        "nombre": "Palco",
+        "precio": 8000,
+        "cantidad": 0,
+        "descripcion": "Asientos numerados en altura de frente al escenario",
+        "imagen": "./imgs/Palco.png"
+    },
+    {
+        "id": 4,
+        "nombre": "Meet & Greet",
+        "precio": 15000,
+        "cantidad": 0,
+        "descripcion": "Acceso exclusivo para conocer a los artistas antes del show y sector a eleccion para el show",
+        "imagen": "./imgs/Meet.png"
+    },
+    {
+        "id": 5,
+        "nombre": "VIP Platinum",
+        "precio": 20000,
+        "cantidad": 0,
+        "descripcion": "Acceso exclusivo a la zona VIP en el escenario con asientos numerados",
+        "imagen": "./imgs/VIP.png"
+    }
+]

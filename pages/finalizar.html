@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../scss/styles.css" />
+    <!-- JS -->
+    <script defer src="../js/finalizar.js"></script>
+    <title>Document</title>
+  </head>
+
+  <body>
+    <h1>Confirmar Compra</h1>
+    <button id="volver" class="volver">Volver al carrito</button>
+    <section class="ingresos">
+      <p>Nombre:</p>
+      <input type="text" id="nombre" placeholder="Julian Zapata" />
+      <p>Direccion:</p>
+      <input type="text" id="direccion" placeholder="General Paz 1234" />
+      <p>Email:</p>
+      <input type="text" id="email" placeholder="julian123@gmial.com" />
+      <p>Metodo de pago:</p>
+      <select name="metodo-pago" id="metodo-pago">
+        <option value="Tarjeta de credito">Tarjeta de credito</option>
+        <option value="Tarjeta de debito">Tarjeta de debito</option>
+        <option value="Mercadopago">Mercado Pago</option>
+        <option value="Paypal">PayPal</option>
+      </select>
+      <button id="finalizar" class="finalizar">Finalizar compra</button>
+    </section>
+    <section id="resumen-compra" class="resumen-compra"></section>
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

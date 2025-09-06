@@ -1,14 +1,37 @@
-$primary-color: #00a700;
+$primary-color: #eeeeee;
+$secondary-color: #0f0f0f;
+$third-color: #1b1b1b;
+%ingresos-final {
+  width: 40%;
+  height: 30px;
+  border-radius: 7px;
+  border: none;
+  margin: 10px 0 20px 0;
+  padding: 6px 15px;
+  font-size: 1em;
+  background-color: $secondary-color;
+  color: $primary-color;
+}
+%boton-comprar {
+  margin: 100px 50px;
+  width: 20%;
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  background-color: #a7ffa7;
+  transition: all 0.2s ease-in-out;
+}
 body {
   font-family: "Open Sans", sans-serif;
   margin: 0;
   padding: 0;
-  background-color: #d8d8d8;
+  background-color: $third-color;
   header {
-    background-color: #333333;
+    background-color: $secondary-color;
     color: $primary-color;
     padding: 10px;
-    font-size: 2em;
+    font-size: 1.7em;
     font-weight: bold;
     margin-bottom: 70px;
     display: flex;
@@ -45,25 +68,25 @@ body {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 50px;
+    gap: 60px;
     width: 100%;
     div {
-      margin: 20px;
+      margin: 0 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      background-color: #333333;
-      width: 35%;
-      height: 470px;
+      background-color: $secondary-color;
+      width: 40%;
+      height: 480px;
       border-radius: 50px;
       gap: 20px;
-      box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+      box-shadow: 7px 10px 8px rgba(0, 0, 0, 0.5);
       button {
         width: 40%;
         height: 40px;
-        color: #000000;
-        background-color: #a7ffa7;
+        color: $primary-color;
+        background-color: $third-color;
         font-size: 1rem;
         border: $primary-color 2px solid;
         border-radius: 5px;
@@ -96,13 +119,14 @@ body {
       width: 17%;
       button {
         margin: 20px 0;
-        width: 50%;
+        width: 15%;
         height: 40px;
         color: #000000;
-        background-color: #a7ffa7;
-        border: $primary-color 2px solid;
+        font-size: 1.2rem;
+        background-color: $primary-color;
+        border: $secondary-color 2px solid;
         border-radius: 5px;
-        transition: all 0.2s ease-in-out;
+        transition: all 0.01s ease-in-out;
       }
       p {
         margin: 10px 0 0 0;
@@ -115,22 +139,95 @@ body {
   }
   .pagar {
     text-align: center;
-    margin-top: 80px;
+    margin-top: 90px;
     p {
-      font-size: large;
+      color: #a7ffa7;
+      font-size: 1.5em;
       font-weight: 800;
     }
     button {
-      width: 20%;
-      height: 50px;
-      border: none;
-      border-radius: 10px;
-      font-weight: 600;
-      background-color: rgb(255, 55, 55);
-      transition: all 0.3s ease-in-out;
+      @extend %boton-comprar;
+      &.rojo {
+        background-color: #ff4343;
+      }
     }
   }
   button:hover {
     transform: scale(1.05);
+  }
+  .volver {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 12px 15px;
+    background-color: $secondary-color;
+    color: $primary-color;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    &:hover {
+      background-color: #a7ffa7;
+      color: #000000;
+    }
+  }
+  .ingresos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    p {
+      color: $primary-color;
+      font-size: 1.3em;
+      font-weight: 500;
+      margin: 30px 0 6px 0;
+    }
+    input {
+      @extend %ingresos-final;
+    }
+    select {
+      @extend %ingresos-final;
+      width: 785px;
+      height: 40px;
+    }
+    button {
+      @extend %boton-comprar;
+    }
+  }
+  .resumen-compra {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: $primary-color;
+    h2 {
+      margin-bottom: 50px;
+    }
+    div {
+      background-color: $primary-color;
+      color: $secondary-color;
+      width: 30%;
+      margin: 40px;
+      padding: 20px;
+      border-radius: 10px;
+      p {
+        text-align: left;
+        font-size: 1.2em;
+        margin: 40px 0;
+        span {
+          margin-left: 80%;
+        }
+      }
+    }
+    h3 {
+      // display: flex;
+      // justify-content: center;
+      // align-items: center;
+      margin: 10px 0;
+      color: $secondary-color;
+      text-align: left;
+      span {
+        margin-left: 80%;
+      }
+    }
   }
 }
